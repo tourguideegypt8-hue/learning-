@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> programming Platform </title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <script src="https://kit.fontawesome.com/a2d9f8f3b0.js" crossorigin="anonymous"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body dir="rtl" class="page">
+
+<header class="topbar">
+  <div class="container">
+    <div class="brand">
+      <h1>Programming.or </h1>
+      <p class="tag">منصة عربية لتعلم كل المهارات</p>
+    </div>
+
+    <nav class="nav">
+      <input id="search" class="search" placeholder="ابحث عن كورس أو موضوع..." />
+      <button id="openSign" class="btn primary">سجل الآن</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h2>اتعلم حاجة جديدة كل يوم</h2>
+      <p>كورسات قصيرة، تفاعلية، ومبنية بالعربي خصوصاً للشباب والمبتدئين.</p>
+      <div class="hero-cta">
+        <a href="#courses" class="btn large">ابدأ التصفح</a>
+        <a id="playDemo" class="btn ghost"><i class="fa fa-play"></i> عرض سريع</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <!-- featured courses -->
+      <article class="card featured">
+        <img src="https://www.emaratalyoum.com/polopoly_fs/1.1397759.1600016964!/image/image.jpg" alt="coding" />
+        <div class="card-body">
+          <h3>مبادئ البرمجة</h3>
+          <p>كورس تمهيدي عملي بلغة بايثون.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="container section">
+  <div class="section-header">
+    <h2>الكورسات</h2>
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="all">الكل</option>
+        <option value="programming">برمجة</option>
+        <option value="design">تصميم</option>
+        <option value="productivity">تطوير الذات</option>
+      </select>
+      <select id="levelFilter">
+        <option value="all">المستوى</option>
+        <option value="beginner">مبتدئ</option>
+        <option value="intermediate">متوسط</option>
+        <option value="advanced">متقدم</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="coursesGrid" class="grid">
+    <!-- course cards will be injected by JS for demo -->
+  </div>
+</section>
+
+<section class="container section about">
+  <h2>ليه تختار منصتنا؟</h2>
+  <div class="grid-3">
+    <div class="feature">
+      <i class="fa fa-chalkboard-teacher fa-2x"></i>
+      <h4>دروس عملية</h4>
+      <p>تمارين تطبيقية ووسائط تفاعلية.</p>
+    </div>
+    <div class="feature">
+      <i class="fa fa-language fa-2x"></i>
+      <h4>عربي مبسّط</h4>
+      <p>شرح واضح باللهجة العربية البسيطة.</p>
+    </div>
+    <div class="feature">
+      <i class="fa fa-certificate fa-2x"></i>
+      <h4>شهادات</h4>
+      <p>شهادات صغيرة بنهايات الكورسات.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2025 تعلم.كوم — كل الحقوق محفوظة</p>
+    <div class="social">
+      <a aria-label="facebook" href="#"><i class="fa fa-facebook"></i></a>
+      <a aria-label="twitter" href="#"><i class="fa fa-twitter"></i></a>
+      <a aria-label="instagram" href="#"><i class="fa fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal sign up (hidden by default) -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <button id="closeModal" class="close">&times;</button>
+    <h3>سجل حساب جديد</h3>
+    <form id="signupForm">
+      <label>الاسم</label>
+      <input id="name" required />
+      <label>البريد الإلكتروني</label>
+      <input id="email" type="email" required />
+      <label>كلمة المرور</label>
+      <input id="password" type="password" required minlength="6" />
+      <button class="btn primary" type="submit">سجل الآن</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+<h2>الدرس التمهيدي</h2>
+<p>رابط الدرس التمهيدي ل مبادئ البرمجة  (كورس تمهيدي عملي بلغة بايثون.
+
+)   :</p>
+<a href="https://www.youtube.com/embed/8QQdIieD4tw?feature=shared">درس الاول  مبادئ البرمجة (كورس تمهيدي عملي بلغة بايثون.)</a>
+
+
+</body>
+</html>
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#" onclick="showSection('home')">Home</a></li>
+    <li><a href="#" onclick="showSection('lesson1')">Lesson 1</a></li>
+    <li><a href="#" onclick="showSection('lesson2')">Lesson 2</a></li>
+  </ul>
+</nav>
+
+<!-- Sections -->
+<div id="home" class="section">
+  <h2>Welcome to the Learning Platform</h2>
+  <p>اختار الدرس من فوق.</p>
+</div>
+
+
+
+<!-- Script -->
+<script src="js/script.js"></script>
+<!-- الدرس الأول: HTML Basics -->
+<div id="lesson1" class="section" style="display:none;">
+  <h2>Lesson 1: مبادئ البرمجة بلغة بايثون  (مقدمة عملية خطوة بخطوة)          </h2>
+  <iframe width="600" height="340" 
+          src=" 
+https://www.youtube.com/embed/ij6qQQlGKtE?feature=shared"
+          title="HTML Basics" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+  </iframe>
+</div>
+
+<!-- الدرس التاني: CSS Basics -->
+<div id="lesson2" class="section" style="display:none;">
+  <h2>Lesson 2: CSS Basics</h2>
+  <iframe width="600" height="340" 
+          src="https://www.youtube.com/embed/yfoY53QXEnI" 
+          title="CSS Basics" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+  </iframe>
+</div>
+   
+<div id="home" class="section">
+  <h2>للحجز و الدعم الفني         </h2>
+  <p>اتصل على              01277915507
+ .</p>
+</div>
+
+
+
+
+
+
+
+</body>
+</html>
